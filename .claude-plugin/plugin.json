@@ -1,0 +1,6 @@
+{
+  "name": "limites-restantes",
+  "version": "0.1.0",
+  "description": "Bandeau permanent : pourcentage restant des limites de cinq heures et hebdomadaire",
+  "types": "./types/index.d.ts"
+}

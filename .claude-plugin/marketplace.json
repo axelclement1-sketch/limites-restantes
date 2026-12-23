@@ -1,0 +1,5 @@
+{
+  "name": "limites-restantes",
+  "owner": { "name": "axelclement1-sketch" },
+  "plugins": [{ "name": "limites-restantes", "source": "./" }]
+}
